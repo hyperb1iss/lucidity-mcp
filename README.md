@@ -14,6 +14,10 @@
 
 Lucidity is a Model Context Protocol (MCP) server designed to enhance the quality of AI-generated code through intelligent, prompt-based analysis. By providing structured guidance to AI coding assistants, Lucidity helps identify and address common quality issues, resulting in cleaner, more maintainable, and more robust code.
 
+<a href="https://glama.ai/mcp/servers/@hyperb1iss/lucidity-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@hyperb1iss/lucidity-mcp/badge" alt="Lucidity MCP server" />
+</a>
+
 Before you commit, just ask Lucidity to analyze the changes instead of vibe-coding yourself into a nightmare hellscape! 😱 💥 🚫
 
 ## 💫 Features
