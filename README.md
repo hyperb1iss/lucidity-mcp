@@ -197,3 +197,8 @@ Created by [Stefanie Jane 🌠](https://github.com/hyperb1iss)
 If you find Lucidity useful, [buy me a Monster Ultra Violet ⚡️](https://ko-fi.com/hyperb1iss)
 
 </div>
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hyperb1iss-lucidity-mcp).
+
